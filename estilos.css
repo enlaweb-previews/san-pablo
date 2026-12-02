@@ -245,3 +245,18 @@ h3{font-size:1.45rem;color:var(--verde)}
 .lb-prev{left:10px}.lb-next{right:10px}
 @media(max-width:700px){.lb-nav{width:40px;height:40px;opacity:.85;top:auto;bottom:max(10px,env(safe-area-inset-bottom));transform:none}.lb-prev{left:14px}.lb-next{right:14px}.lb-fig{padding:60px 0 64px}.lb-cap{padding:0 64px}}
 body.lb-open{overflow:hidden}
+
+/* Pie de foto en galería (tonina y las que lo necesiten) */
+.masonry .gal-fig{display:inline-block;width:100%;margin:0 0 12px;break-inside:avoid;page-break-inside:avoid}
+.masonry .gal-fig img{margin-bottom:6px;display:block}
+.masonry .gal-fig figcaption{padding:0 4px 2px;line-height:1.35;color:var(--tierra)}
+.masonry .gal-nom{display:block;font-weight:800;font-size:.9rem;color:var(--verde)}
+.masonry .gal-sci{display:block;font-style:italic;font-weight:600;font-size:.82rem}
+.masonry .gal-cred{display:block;margin-top:2px;font-size:.72rem;font-weight:600;color:#7a6b5a}
+.pdf-mode .masonry .gal-fig{margin:0}
+.pdf-mode .masonry .gal-fig img{margin:0}
+.lb-cap{display:flex;flex-direction:column;align-items:center;gap:2px}
+.lb-cap .gal-nom{font-weight:800;color:#fffaf2}
+.lb-cap .gal-sci{font-style:italic;font-size:.8rem;color:#e9dcc6}
+.lb-cap .gal-cred{font-size:.72rem;opacity:.85}
+.lb-cap .lb-n{font-size:.75rem;opacity:.7;margin-top:4px}

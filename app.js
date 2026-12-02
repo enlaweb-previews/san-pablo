@@ -92,7 +92,10 @@
     function show(i){
       idx=(i+thumbs.length)%thumbs.length; var t=thumbs[idx];
       img.classList.add('ld'); img.onload=img.onerror=function(){ img.classList.remove('ld'); };
-      img.src=full(t); img.alt=t.alt; cap.textContent=t.alt+'  ·  '+(idx+1)+' / '+thumbs.length;
+      img.src=full(t); img.alt=t.alt;
+      var fig=t.closest('figure'), fc=fig&&fig.querySelector('figcaption');
+      if(fc){ cap.innerHTML=fc.innerHTML+' <span class="lb-n">'+(idx+1)+' / '+thumbs.length+'</span>'; }
+      else { cap.textContent=t.alt+'  ·  '+(idx+1)+' / '+thumbs.length; }
       [1,-1].forEach(function(d){ var n=new Image(); n.src=full(thumbs[(idx+d+thumbs.length)%thumbs.length]); });
     }
     function open(i,from){ opener=from; lb.hidden=false; document.body.classList.add('lb-open'); show(i); $('.lb-x',lb).focus(); }
